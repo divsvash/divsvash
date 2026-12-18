@@ -1,6 +1,6 @@
 # divyanshi
 
-i get stuck on things when i can't figure out how they work, and end up spiralling on them
+i keep pulling at abstractions until i find what's underneath them
 
 working on:\
 -harnessmaxing local models [forge](https://github.com/divsvash/forge-v2)\
